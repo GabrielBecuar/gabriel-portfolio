@@ -14,7 +14,9 @@ function Hero({ language }) {
 
         <div className="availability">
           <span className="availability-dot"></span>
-          {isSpanish ? 'Disponible para oportunidades' : 'Available for opportunities'}
+          {isSpanish
+            ? 'Disponible para oportunidades'
+            : 'Available for opportunities'}
         </div>
 
         <p className="hero-greeting">
@@ -33,8 +35,8 @@ function Hero({ language }) {
 
         <p className="hero-description">
           {isSpanish
-            ? 'Desarrollador de software enfocado en crear aplicaciones web modernas, funcionales y escalables. Experiencia trabajando con Angular, React, Node.js y APIs REST.'
-            : 'Software developer focused on building modern, functional and scalable web applications. Experienced with Angular, React, Node.js and REST APIs.'}
+            ? 'Desarrollador de software enfocado en crear aplicaciones web modernas, funcionales y escalables. Experiencia trabajando con Angular, React, Node.js, .NET y APIs REST.'
+            : 'Software developer focused on building modern, functional and scalable web applications. Experienced with Angular, React, Node.js, .NET and REST APIs.'}
         </p>
 
         <div className="hero-buttons">
@@ -49,23 +51,25 @@ function Hero({ language }) {
         </div>
 
         <div className="hero-socials">
-            <a
-                href="https://github.com/GabrielBecuar"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="GitHub"
-            >
-                GitHub ↗
-            </a>
 
-            <a
-                href="https://www.linkedin.com/"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="LinkedIn"
-            >
-                LinkedIn ↗
-            </a>
+          <a
+            href="https://github.com/GabrielBecuar"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            GitHub ↗
+          </a>
+
+          <a
+            href="https://mx.linkedin.com/in/gabriel-becuar-garcia-b07849220"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            LinkedIn ↗
+          </a>
+
         </div>
 
       </div>
@@ -74,8 +78,11 @@ function Hero({ language }) {
         <div className="hero-glow"></div>
 
         <div className="profile-placeholder">
-          <span>GB</span>
-          <p>{isSpanish ? 'Tu fotografía aquí' : 'Your photo here'}</p>
+          <img
+            src="/images/gabriel-pixel.png"
+            alt="Gabriel Becuar - Developer Pixel Art"
+            className="profile-image"
+          />
         </div>
 
         <div className="floating-card card-react">
@@ -89,11 +96,18 @@ function Hero({ language }) {
         <div className="floating-card card-node">
           <span>⬡</span> Node.js
         </div>
+
+        <div className="floating-card card-dotnet">
+          <span>◆</span> .NET
+        </div>
+
       </div>
 
       <a href="#about" className="scroll-indicator">
         <ArrowDown size={17} />
-        {isSpanish ? 'Desliza para conocer más' : 'Scroll to discover more'}
+        {isSpanish
+          ? 'Desliza para conocer más'
+          : 'Scroll to discover more'}
       </a>
 
     </section>

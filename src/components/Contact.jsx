@@ -1,4 +1,3 @@
-
 import {
   Mail,
   Phone,
@@ -115,6 +114,24 @@ function Contact({ language }) {
             <div>
               <span>{isSpanish ? 'Repositorio de proyectos' : 'My Projects'}</span>
               <h4>github.com/GabrielBecuar</h4>
+            </div>
+
+            <ExternalLink size={17} />
+          </a>
+
+          <a
+            href="https://mx.linkedin.com/in/gabriel-becuar-garcia-b07849220"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="contact-card"
+          >
+            <div className="contact-card-icon">
+                <span className="linkedin-icon">in</span>
+            </div>
+
+            <div>
+              <span>{isSpanish ? 'Perfil profesional' : 'Professional Profile'}</span>
+              <h4>LinkedIn</h4>
             </div>
 
             <ExternalLink size={17} />
