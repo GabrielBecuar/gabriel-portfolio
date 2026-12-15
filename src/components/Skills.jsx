@@ -104,9 +104,9 @@ function Skills({ language }) {
                   <Icon size={25} />
                 </div>
 
-                <span className="skill-number">
+                {/* <span className="skill-number">
                   0{index + 1}
-                </span>
+                </span> */}
 
               </div>
 

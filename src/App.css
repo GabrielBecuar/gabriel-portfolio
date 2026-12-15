@@ -754,6 +754,12 @@
     linear-gradient(135deg, #19342d, #11111b);
 }
 
+.project-preview-5 {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(245,158,11,0.16), transparent 55%),
+    linear-gradient(135deg, #3a2b20, #11111b);
+}
+
 .project-preview-top {
   display: flex;
   align-items: center;
@@ -1423,4 +1429,25 @@
   left: 5px;
   bottom: auto;
   right: auto;
+}
+
+
+/* Additional project preview variations */
+
+.project-preview-5 {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(236,72,153,0.2), transparent 55%),
+    linear-gradient(135deg, #3b203c, #11111b);
+}
+
+.project-preview-6 {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(245,158,11,0.18), transparent 55%),
+    linear-gradient(135deg, #3a2b20, #11111b);
+}
+
+.project-preview-7 {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(20,184,166,0.18), transparent 55%),
+    linear-gradient(135deg, #19342d, #11111b);
 }

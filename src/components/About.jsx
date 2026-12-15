@@ -63,7 +63,7 @@ function About({ language }) {
         <div className="about-cards">
 
           <div className="about-card">
-            <span className="about-card-number">01</span>
+            <span className="about-card-number"></span>
             <h4>Frontend Development</h4>
             <p>
               {isSpanish
@@ -73,7 +73,7 @@ function About({ language }) {
           </div>
 
           <div className="about-card">
-            <span className="about-card-number">02</span>
+            <span className="about-card-number"></span>
             <h4>Backend Development</h4>
             <p>
               {isSpanish
@@ -83,7 +83,7 @@ function About({ language }) {
           </div>
 
           <div className="about-card">
-            <span className="about-card-number">03</span>
+            <span className="about-card-number"></span>
             <h4>Continuous Learning</h4>
             <p>
               {isSpanish

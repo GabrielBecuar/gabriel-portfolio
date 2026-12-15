@@ -1,9 +1,4 @@
 
-import {
-  ArrowDown,
-  ArrowUpRight
-} from 'lucide-react';
-
 function Hero({ language }) {
   const isSpanish = language === 'es';
 
@@ -12,12 +7,12 @@ function Hero({ language }) {
 
       <div className="hero-content">
 
-        <div className="availability">
+        {/* <div className="availability">
           <span className="availability-dot"></span>
           {isSpanish
             ? 'Disponible para oportunidades'
             : 'Available for opportunities'}
-        </div>
+        </div> */}
 
         <p className="hero-greeting">
           {isSpanish ? 'Hola, soy' : "Hello, I'm"}
@@ -42,7 +37,7 @@ function Hero({ language }) {
         <div className="hero-buttons">
           <a href="#projects" className="button-primary">
             {isSpanish ? 'Ver mis proyectos' : 'View my projects'}
-            <ArrowUpRight size={18} />
+            
           </a>
 
           <a href="#contact" className="button-secondary">
@@ -58,7 +53,7 @@ function Hero({ language }) {
             rel="noopener noreferrer"
             aria-label="GitHub"
           >
-            GitHub ↗
+            GitHub 
           </a>
 
           <a
@@ -67,7 +62,7 @@ function Hero({ language }) {
             rel="noopener noreferrer"
             aria-label="LinkedIn"
           >
-            LinkedIn ↗
+            LinkedIn 
           </a>
 
         </div>
@@ -104,7 +99,7 @@ function Hero({ language }) {
       </div>
 
       <a href="#about" className="scroll-indicator">
-        <ArrowDown size={17} />
+        
         {isSpanish
           ? 'Desliza para conocer más'
           : 'Scroll to discover more'}

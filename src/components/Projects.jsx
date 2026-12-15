@@ -2,10 +2,14 @@
 import {
   ExternalLink,
   FolderCode,
-  BriefcaseBusiness,
   Stethoscope,
   Globe,
-  Code2
+  Code2,
+  MapPin,
+  ShoppingBag,
+  LayoutTemplate,
+  Smile,
+  Palette
 } from 'lucide-react';
 
 function Projects({ language }) {
@@ -15,64 +19,98 @@ function Projects({ language }) {
     {
       id: 1,
       title: 'Clínica Integral',
-      category: isSpanish ? 'Proyecto personal' : 'Personal Project',
+      category: isSpanish ? 'Sistema de gestión clínica' : 'Clinical Management System',
       description: isSpanish
-        ? 'Sistema web de gestión médica para administrar pacientes, usuarios, citas y permisos según el rol de cada usuario.'
-        : 'Medical management web application for handling patients, users, appointments and role-based permissions.',
+        ? 'Aplicación web para administrar citas, pacientes, consultas y usuarios. Incluye permisos por roles, disponibilidad médica, mensajería y generación de reportes.'
+        : 'Web application for managing appointments, patients, consultations and users. Includes role-based permissions, doctor availability, messaging and report generation.',
       technologies: ['React', 'Supabase', 'JavaScript', 'CSS'],
       icon: Stethoscope,
       status: isSpanish ? 'En desarrollo' : 'In Development',
       type: 'personal',
-      github: 'https://github.com/GabrielBecuar',
       demo: null
     },
     {
       id: 2,
-      title: 'CT Internacional / CT Integral',
-      category: isSpanish ? 'Experiencia profesional' : 'Professional Experience',
+      title: 'Localia',
+      category: isSpanish ? 'Plataforma digital' : 'Digital Platform',
       description: isSpanish
-        ? 'Participación en el desarrollo y mantenimiento de módulos empresariales, interfaces con Angular e integración de servicios mediante APIs REST.'
-        : 'Contributed to the development and maintenance of enterprise modules, Angular interfaces and REST API integrations.',
-      technologies: ['Angular', 'JavaScript', 'TypeScript', 'Node.js', 'REST APIs'],
-      icon: BriefcaseBusiness,
-      status: isSpanish ? 'Experiencia laboral' : 'Work Experience',
-      type: 'professional',
-      github: null,
+        ? 'Plataforma orientada a dar visibilidad a negocios y facilitar que las personas descubran establecimientos y servicios.'
+        : 'A platform designed to improve business visibility and help people discover local establishments and services.',
+      technologies: ['Angular', 'TypeScript'],
+      icon: MapPin,
+      status: isSpanish ? 'En desarrollo' : 'In Development',
+      type: 'personal',
       demo: null
     },
     {
       id: 3,
-      title: isSpanish ? 'Proyectos personales' : 'Personal Projects',
-      category: isSpanish ? 'Desarrollo personal' : 'Personal Development',
+      title: 'FUERA DE LÍNEA',
+      category: isSpanish ? 'Sitio web de marca' : 'Brand Website',
       description: isSpanish
-        ? 'Aplicaciones y ejercicios de programación enfocados en fortalecer mis conocimientos de desarrollo web y buenas prácticas.'
-        : 'Applications and programming exercises focused on strengthening my web development skills and best practices.',
-      technologies: ['React', 'JavaScript', 'HTML5', 'CSS3'],
-      icon: Code2,
-      status: isSpanish ? 'En actualización' : 'Being Updated',
+        ? 'Sitio web para una marca de ropa y calzado con una identidad visual inspirada en la estética retro. Presenta sus productos y el flujo de pedidos; los pagos en línea aún no están habilitados.'
+        : 'Website for a clothing and footwear brand with a visual identity inspired by retro aesthetics. Presents its products and order workflow; online payments are not enabled yet.',
+      technologies: [],
+      icon: ShoppingBag,
+      status: isSpanish ? 'Publicado' : 'Live',
       type: 'personal',
-      github: 'https://github.com/GabrielBecuar',
-      demo: null
+      demo: 'https://fuera-de-linea.vercel.app'
     },
     {
       id: 4,
-      title: 'WordPress',
+      title: 'Sonrisa Dental',
+      category: isSpanish ? 'Sitio web para clínica dental' : 'Dental Clinic Website',
+      description: isSpanish
+        ? 'Sitio web para presentar los servicios de una clínica dental, su información y los medios de contacto para pacientes interesados.'
+        : 'Website presenting a dental clinic’s services, information and contact options for prospective patients.',
+      technologies: [],
+      icon: Smile,
+      status: isSpanish ? 'Publicado' : 'Live',
+      type: 'personal',
+      demo: 'https://sonrisa-dental-alpha.vercel.app'
+    },
+    {
+      id: 5,
+      title: 'Digital Creativo',
+      category: isSpanish ? 'Sitio web de marca' : 'Brand Website',
+      description: isSpanish
+        ? 'Sitio web de la marca Digital Creativo, enfocado en presentar servicios de desarrollo web y edición de video.'
+        : 'Website for the Digital Creativo brand, focused on presenting web development and video editing services.',
+      technologies: [],
+      icon: Palette,
+      status: isSpanish ? 'Publicado' : 'Live',
+      type: 'personal',
+      demo: 'https://digital-creativo.vercel.app'
+    },
+    {
+      id: 6,
+      title: isSpanish ? 'Plantilla web para negocios' : 'Business Website Template',
       category: isSpanish ? 'Desarrollo web' : 'Web Development',
       description: isSpanish
-        ? 'Desarrollo de sitios web para clientes utilizando WordPress, personalización visual y construcción de páginas adaptadas a sus necesidades.'
-        : 'Website development for clients using WordPress, visual customization and page building tailored to their needs.',
+        ? 'Plantilla web reutilizable para crear sitios de negocios y presentar información, servicios y medios de contacto de forma clara y organizada.'
+        : 'Reusable website template for businesses, designed to present information, services and contact details clearly and consistently.',
+      technologies: ['React', 'Vite', 'JavaScript', 'CSS'],
+      icon: LayoutTemplate,
+      status: isSpanish ? 'Proyecto realizado' : 'Completed Project',
+      type: 'personal',
+      demo: null
+    },
+    {
+      id: 7,
+      title: isSpanish ? 'Otros sitios WordPress' : 'Other WordPress Websites',
+      category: isSpanish ? 'Desarrollo web para clientes' : 'Client Web Development',
+      description: isSpanish
+        ? 'Selección de sitios web realizados para distintos proyectos y clientes mediante WordPress y personalización de sus páginas.'
+        : 'A selection of websites created for different projects and clients using WordPress and customized page layouts.',
       technologies: ['WordPress', 'HTML', 'CSS'],
       icon: Globe,
       status: isSpanish ? 'Proyectos realizados' : 'Completed Projects',
       type: 'personal',
-      github: null,
       demo: null
     }
   ];
 
   return (
     <section className="projects section-container" id="projects">
-
       <div className="section-heading">
         <span className="section-subtitle">
           {isSpanish ? 'MI TRABAJO' : 'MY WORK'}
@@ -87,27 +125,21 @@ function Projects({ language }) {
 
         <p>
           {isSpanish
-            ? 'Una selección de proyectos personales y experiencia profesional en desarrollo de software.'
-            : 'A selection of personal projects and professional software development experience.'}
+            ? 'Una selección de proyectos personales y desarrollos web en los que he trabajado.'
+            : 'A selection of personal projects and web developments I have worked on.'}
         </p>
       </div>
 
       <div className="projects-grid">
-
         {projects.map((project) => {
           const Icon = project.icon;
 
           return (
             <article className="project-card" key={project.id}>
-
               <div className={`project-preview project-preview-${project.id}`}>
                 <div className="project-preview-top">
                   <span className="project-preview-logo">
                     <Icon size={23} />
-                  </span>
-
-                  <span className="project-preview-number">
-                    0{project.id}
                   </span>
                 </div>
 
@@ -122,7 +154,6 @@ function Projects({ language }) {
               </div>
 
               <div className="project-info">
-
                 <div className="project-meta">
                   <span className="project-category">
                     {project.category}
@@ -139,30 +170,18 @@ function Projects({ language }) {
                   {project.description}
                 </p>
 
-                <div className="project-technologies">
-                  {project.technologies.map((technology) => (
-                    <span key={technology}>
-                      {technology}
-                    </span>
-                  ))}
-                </div>
+                {project.technologies.length > 0 && (
+                  <div className="project-technologies">
+                    {project.technologies.map((technology) => (
+                      <span key={technology}>
+                        {technology}
+                      </span>
+                    ))}
+                  </div>
+                )}
 
                 <div className="project-actions">
-
-                  {project.github && (
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="project-link"
-                    >
-                      <Code2 size={17} />
-                      GitHub
-                      <ExternalLink size={14} />
-                    </a>
-                  )}
-
-                  {project.demo && (
+                  {project.demo ? (
                     <a
                       href={project.demo}
                       target="_blank"
@@ -170,25 +189,22 @@ function Projects({ language }) {
                       className="project-link"
                     >
                       <ExternalLink size={17} />
-                      Demo
+                      {isSpanish ? 'Ver sitio' : 'Visit website'}
+                      <ExternalLink size={14} />
                     </a>
-                  )}
-
-                  {!project.github && !project.demo && (
+                  ) : (
                     <span className="project-private">
                       <FolderCode size={17} />
-                      {isSpanish ? 'Información disponible' : 'Details available'}
+                      {isSpanish
+                        ? 'Información del proyecto'
+                        : 'Project information'}
                     </span>
                   )}
-
                 </div>
-
               </div>
-
             </article>
           );
         })}
-
       </div>
 
       <div className="projects-github">
@@ -218,7 +234,6 @@ function Projects({ language }) {
           <ExternalLink size={16} />
         </a>
       </div>
-
     </section>
   );
 }

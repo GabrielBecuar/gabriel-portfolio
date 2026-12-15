@@ -86,7 +86,7 @@ function Contact({ language }) {
           </a>
 
           <a
-            href="tel:+526621232945"
+            href="tel:+526625980758"
             className="contact-card"
           >
             <div className="contact-card-icon">
@@ -95,7 +95,7 @@ function Contact({ language }) {
 
             <div>
               <span>{isSpanish ? 'Teléfono' : 'Phone Number'}</span>
-              <h4>+52 662 123 2945</h4>
+              <h4>+52 662 598 0758</h4>
             </div>
 
             <ExternalLink size={17} />
@@ -148,10 +148,10 @@ function Contact({ language }) {
             : 'Open to new professional opportunities.'}
         </span>
 
-        <span className="contact-availability">
+        {/* <span className="contact-availability">
           <span className="availability-dot"></span>
           {isSpanish ? 'Abierto a oportunidades' : 'Open to opportunities'}
-        </span>
+        </span> */}
       </div>
 
     </section>
